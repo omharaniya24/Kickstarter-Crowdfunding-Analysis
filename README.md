@@ -31,7 +31,6 @@ This project aims to answer the following business questions:
 | MySQL               | Data Processing & Analysis              |
 | Tableau             | Interactive Dashboard Development       |
 | Power BI            | KPI Dashboard & Business Intelligence   |
-| GitHub              | Project Documentation & Version Control |
 
 ---
 
